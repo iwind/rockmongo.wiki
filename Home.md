@@ -1,0 +1,1 @@
+* [Configure](http://rockmongo.com/wiki/configuration?lang=en_us)
